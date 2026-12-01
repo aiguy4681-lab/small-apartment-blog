@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aiguy4681-lab.github.io/small-apartment-blog/sitemap.xml

@@ -2,7 +2,7 @@
 
 > Small Apartment Blog is a practical guide to organizing, decorating and making the most of a small apartment — written for renters in the UK and USA. Every guide is a plain-language, room-by-room how-to with real costs and no-drill, deposit-safe ideas.
 
-- [Small Apartment Blog](https://aiguy4681-lab.github.io/small-apartment-blog/): The homepage — all 25 guides, plus small-apartment location guides for London, Manchester, Birmingham, New York, Los Angeles and Chicago.
+- [Small Apartment Blog](https://aiguy4681-lab.github.io/small-apartment-blog/): The homepage — all 26 guides, plus small-apartment location guides for London, Manchester, Birmingham, New York, Los Angeles and Chicago.
 
 ## Guides
 
@@ -25,6 +25,7 @@
 - [The One-Cupboard Pantry: Dry Goods Storage for Flats Without One](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-pantry.html): No pantry? Build a one-cupboard pantry: uniform jars, meal-based zones and a stock list that end cupboard avalanches in small flats.
 - [Plants in Small Apartments: Greenery That Takes No Floor Space](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-plants.html): Plants in small apartments: unkillable starter plants, hanging and trailing ideas, plant stands and renter-safe watering — greenery with no floor space.
 - [Renter-Friendly Storage Ideas That Don't Damage Walls](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-renterstorage.html): Renter-friendly storage ideas that don't damage walls: no-drill shelves, hooks, tension rods and freestanding units that keep your deposit safe.
+- [Room Dividers for Small Apartments: 6 Plant-Filled Partitions That Zone a Studio Without Walls](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-dividers.html): Room dividers for small apartments: 6 plant-filled partitions that zone a studio without walls, block no light, and need no drilling — wood, marble, shelves and LED-lit designs.
 - [Seasonal Clothes Rotation: The Twice-a-Year Swap That Frees Your Wardrobe](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-seasonal.html): Seasonal clothes rotation for small wardrobes: the twice-a-year swap — wash, box, label, store — that frees half your wardrobe in two hours.
 - [Shoe Storage for Narrow Hallways: 8 Slim Fixes](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-shoes.html): Shoe storage for narrow hallways: 8 slim fixes under 12 inches deep, from tall racks and tilt-out cabinets to the one-pair-out rule.
 - [Under-Bed Storage: The 15 Square Feet You're Wasting](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-underbed.html): Under-bed storage done properly: the right drawers, boxes and vacuum bags for the 15 sq ft under your bed, zoned like a map so everything is findable.

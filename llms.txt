@@ -2,11 +2,12 @@
 
 > Small Apartment Blog is a practical guide to organizing, decorating and making the most of a small apartment — written for renters in the UK and USA. Every guide is a plain-language, room-by-room how-to with real costs and no-drill, deposit-safe ideas.
 
-- [Small Apartment Blog](https://aiguy4681-lab.github.io/small-apartment-blog/): The homepage — all 26 guides, plus small-apartment location guides for London, Manchester, Birmingham, New York, Los Angeles and Chicago.
+- [Small Apartment Blog](https://aiguy4681-lab.github.io/small-apartment-blog/): The homepage — all 27 guides, plus small-apartment location guides for London, Manchester, Birmingham, New York, Los Angeles and Chicago.
 
 ## Guides
 
 - [Small Bathroom Storage That Doesn't Need a Single Screw](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-bathroom.html): Small bathroom storage that needs no screws: over-toilet shelving, adhesive and suction storage, and under-sink organizers a landlord can't fault.
+- [Small Apartment Bedroom Layout: 5 Layouts That Actually Fit (With Real Measurements)](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-bedroom-layout.html): Small apartment bedroom layout: 5 layouts that actually fit, with real room and bed measurements, walkway clearances and before/after examples — for UK and US flats, renter-friendly.
 - [Make a Small Room Look Bigger: 10 Colour and Styling Tricks](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-bigger.html): Make a small room look bigger: 10 colour and styling tricks — light colours, mirrors, high sheer curtains, leggy furniture and half-empty surfaces.
 - [Small Apartment Cleaning Schedule That Actually Works](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-cleaning.html): A small apartment cleaning schedule that actually works: daily 10-minute resets, a weekly clean, and monthly deep-clean tasks that fit a busy life.
 - [Weekend Closet Makeover: Empty It, Zone It, Refill It](https://aiguy4681-lab.github.io/small-apartment-blog/assets/guide-closetmakeover.html): The weekend closet makeover: empty it, zone it, refill it. The three-hour method organizers use on small closets, plus the donation-bag rule.

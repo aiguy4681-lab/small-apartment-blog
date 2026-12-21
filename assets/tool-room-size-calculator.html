@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Free room size calculator for small flats: enter length and width in feet or metres to get floor area in sq ft and sq m, perimeter, paint and flooring estimates, and whether a bed, sofa or desk fits." />
+<link rel="canonical" href="https://aiguy4681-lab.github.io/small-apartment-blog/assets/tool-room-size-calculator.html" />
+<meta name="robots" content="index, follow" /><meta name="author" content="Nexgen" />
+<meta property="og:type" content="website" /><meta property="og:site_name" content="Small Apartment Blog" />
+<meta property="og:title" content="Room Size Calculator: Area, Paint, Flooring &amp; Furniture Fit" />
+<meta property="og:description" content="Measure once, buy right: floor area, perimeter, paint and flooring estimates, plus a bed/sofa/desk fit check for small rooms." />
+<meta property="og:url" content="https://aiguy4681-lab.github.io/small-apartment-blog/assets/tool-room-size-calculator.html" />
+<meta name="twitter:card" content="summary" />
+<title>Room Size Calculator: Area, Paint, Flooring &amp; Furniture Fit</title>
+<style>
+:root{--bg:#faf7f1;--surface:#fff;--surface2:#f1eadf;--ink:#243020;--ink2:#5a6656;--line:#e2d9c8;--green:#2f5233;--terra:#bc5a28;--terra-soft:#f7e6d8;--shadow:0 10px 30px rgba(36,48,32,.10);--radius:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#161a14;--surface:#1f251c;--surface2:#262e22;--ink:#ece7da;--ink2:#a9b3a0;--line:#39422f;--green:#9dc08b;--terra:#e08a4e;--terra-soft:#3d2c1c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;font-size:17px;line-height:1.65}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}a{color:var(--green)}.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0}.brand{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none}.brand span{color:var(--terra)}
+.crumbs{font-size:.9rem;color:var(--ink2);margin:22px 0 6px}.crumbs a{color:var(--ink2)}
+h1{font-size:clamp(1.8rem,4.4vw,2.6rem);margin:6px 0 10px}h2{font-size:1.45rem;margin:28px 0 8px}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--terra-soft);color:var(--terra);padding:4px 10px;border-radius:999px}
+.quick-answer{background:var(--surface2);border-left:4px solid var(--green);border-radius:12px;padding:14px 18px;margin:0 0 18px}.quick-answer p{margin:0}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;margin:20px 0}
+.toggle{display:flex;gap:8px;margin-bottom:16px}.toggle button{flex:1;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface2);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-color-scheme:dark){.toggle button[aria-pressed="true"]{color:#141a12}}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:700;font-size:.95rem}label span{display:block;color:var(--ink2);font-weight:400;font-size:.85rem}
+input{width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1.1rem}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.result{background:var(--surface2);border-radius:12px;padding:14px}.result b{display:block;font-family:Georgia,serif;font-size:1.45rem;line-height:1.15}.result span{color:var(--ink2);font-size:.88rem}
+.fit{list-style:none;padding:0;margin:10px 0 0}.fit li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.fit .yes{color:var(--green);font-weight:800;white-space:nowrap}.fit .no{color:var(--terra);font-weight:800;white-space:nowrap}.fit small{color:var(--ink2)}
+.btn{display:inline-block;margin-top:18px;padding:12px 20px;border:0;border-radius:10px;background:var(--terra);color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.note{color:var(--ink2);font-size:.92rem}
+.more{margin-top:36px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}.more h2{margin-top:0;font-size:1.2rem}
+footer.site{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--ink2);font-size:.93rem}footer.site a{color:var(--ink2);margin-right:16px}
+@media(max-width:560px){.fields{grid-template-columns:1fr}.tool{padding:16px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Room Size Calculator","url":"https://aiguy4681-lab.github.io/small-apartment-blog/assets/tool-room-size-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","@id":"../index.html#author","name":"Nexgen"},"inLanguage":"en"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aiguy4681-lab.github.io/small-apartment-blog/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://aiguy4681-lab.github.io/small-apartment-blog/#tools"},{"@type":"ListItem","position":3,"name":"Room Size Calculator","item":"https://aiguy4681-lab.github.io/small-apartment-blog/assets/tool-room-size-calculator.html"}]}
+</script>
+</head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Small Apartment <span>Blog</span></a></div></header>
+<main class="wrap"><p class="crumbs"><a href="../index.html">Home</a> › <a href="../index.html#tools">Free tools</a> › Room Size Calculator</p>
+<span class="tag">Free tool</span>
+<h1>Room Size Calculator</h1>
+<div class="quick-answer"><p><strong>Quick answer:</strong> enter your room's length and width and this free calculator gives you the floor area in square feet and square metres, the perimeter, how much paint and flooring to buy, and whether a bed, sofa or desk actually fits — before you spend money on furniture that will not go through the door.</p></div>
+
+<section class="tool" aria-label="Room size calculator">
+<div class="toggle" role="group" aria-label="Units">
+<button type="button" id="unitFt" aria-pressed="true">Feet (ft)</button>
+<button type="button" id="unitM" aria-pressed="false">Metres (m)</button>
+</div>
+<div class="fields">
+<label>Room length <span id="lenHint">in feet, e.g. 12</span><input id="length" type="number" inputmode="decimal" min="0" step="0.1" value="12"></label>
+<label>Room width <span id="widHint">in feet, e.g. 10</span><input id="width" type="number" inputmode="decimal" min="0" step="0.1" value="10"></label>
+<label>Ceiling height <span>for the paint estimate</span><input id="height" type="number" inputmode="decimal" min="0" step="0.1" value="8"></label>
+<label>Flooring box coverage <span id="boxHint">sq ft per box (check the pack)</span><input id="box" type="number" inputmode="decimal" min="0" step="0.1" value="20"></label>
+</div>
+
+<div class="results" aria-live="polite">
+<div class="result"><b id="areaFt">—</b><span>floor area (sq ft)</span></div>
+<div class="result"><b id="areaM">—</b><span>floor area (sq m)</span></div>
+<div class="result"><b id="perim">—</b><span>perimeter</span></div>
+<div class="result"><b id="paint">—</b><span>paint for walls, 2 coats</span></div>
+<div class="result"><b id="flooring">—</b><span>flooring boxes (+10% waste)</span></div>
+</div>
+
+<h2>Will it fit?</h2>
+<ul class="fit" id="fitList"></ul>
+<p class="note">Fit check uses the item's footprint only. Leave walking space around beds and sofas — in a small room, tape the outline on the floor first and live with it for a day. Estimates assume a rectangular room, one coat covering about 350 sq ft per gallon (about 10 sq m per litre), and no deduction for doors and windows.</p>
+<button class="btn" type="button" id="shareBtn">Copy / share result</button>
+<p class="note" id="shareMsg" aria-live="polite"></p>
+</section>
+
+<h2>How to measure a small room properly</h2>
+<p>Measure wall to wall at floor level, in two places, and use the smaller number — old flats are rarely square. Note alcoves, chimney breasts and door swings separately; they steal the exact corner you planned for the wardrobe. If the room is L-shaped, split it into two rectangles, run the calculator twice, and add the areas.</p>
+<p>As a planning guide, a double bed needs roughly 10 × 10 ft (3 × 3 m) to feel workable with bedside space, and a studio under 300 sq ft (28 sq m) lives or dies by zoning — see our <a href="guide-zones.html">one room, five zones guide</a>. Before ordering anything, run through the <a href="guide-first-apartment-checklist.html">first apartment checklist</a> so the big pieces arrive in the right order, and use the <a href="guide-bedroom-layout.html">small bedroom layout guide</a> to place the bed where the room actually allows it.</p>
+
+<div class="more"><h2>Keep reading</h2><ul>
+<li><a href="guide-zones.html">One Room, Five Zones: How to Divide a Studio Apartment</a></li>
+<li><a href="guide-bedroom-layout.html">Small Bedroom Layout: 5 Layouts That Actually Fit</a></li>
+<li><a href="guide-first-apartment-checklist.html">First Apartment Checklist: Everything You Need, Room by Room</a></li>
+<li><a href="tool-rent-affordability-calculator.html">Rent Affordability Calculator (free tool)</a></li>
+<li><a href="../index.html">Small Apartment Blog homepage</a></li>
+</ul></div>
+</main>
+<footer class="site"><div class="wrap"><a href="../index.html">Home</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../contact.html">Contact</a><a href="../terms.html">Terms</a>
+<p>Small Apartment Blog — written by Nexgen, who has lived in a small apartment for 12 years. No affiliate links on this site.</p></div></footer>
+<script>
+(function(){
+"use strict";
+var FT_PER_M=3.28084, SQFT_PER_SQM=10.7639;
+var unit="ft";
+var els={};
+["length","width","height","box","areaFt","areaM","perim","paint","flooring","fitList","unitFt","unitM","lenHint","widHint","boxHint","shareBtn","shareMsg"].forEach(function(id){els[id]=document.getElementById(id);});
+var items=[
+ {name:"Single bed",ft:[6.25,3.1],note:"75 × 37 in"},
+ {name:"Double bed",ft:[6.25,4.6],note:"75 × 55 in"},
+ {name:"Queen bed",ft:[6.7,5],note:"80 × 60 in"},
+ {name:"King bed",ft:[6.7,6.3],note:"80 × 76 in"},
+ {name:"2-seat sofa",ft:[5.5,3],note:"about 66 × 36 in"},
+ {name:"3-seat sofa",ft:[7,3],note:"about 84 × 36 in"},
+ {name:"Desk",ft:[4,2],note:"48 × 24 in"},
+ {name:"Dining table for 4",ft:[4,3],note:"48 × 36 in"}
+];
+function num(el){var v=parseFloat(el.value);return isFinite(v)&&v>0?v:0;}
+function fmt(v,d){return v.toLocaleString("en-GB",{minimumFractionDigits:d,maximumFractionDigits:d});}
+function calc(){
+ var L=num(els.length),W=num(els.width),H=num(els.height),box=num(els.box);
+ var lFt=unit==="ft"?L:L*FT_PER_M, wFt=unit==="ft"?W:W*FT_PER_M, hFt=unit==="ft"?H:H*FT_PER_M;
+ var areaFt=lFt*wFt, areaM=areaFt/SQFT_PER_SQM, perFt=2*(lFt+wFt);
+ var wallFt=perFt*hFt, gallons=wallFt*2/350, litres=gallons*3.785;
+ var boxSqFt=unit==="ft"?box:box*SQFT_PER_SQM;
+ var boxes=boxSqFt>0?Math.ceil(areaFt*1.1/boxSqFt):0;
+ els.areaFt.textContent=areaFt?fmt(areaFt,0)+" sq ft":"—";
+ els.areaM.textContent=areaM?fmt(areaM,1)+" sq m":"—";
+ els.perim.textContent=perFt?fmt(perFt,1)+" ft / "+fmt(perFt/FT_PER_M,1)+" m":"—";
+ els.paint.textContent=wallFt?fmt(gallons,1)+" gal ("+fmt(litres,1)+" L)":"—";
+ els.flooring.textContent=boxes?boxes+(boxes===1?" box":" boxes"):"—";
+ els.fitList.innerHTML=items.map(function(it){
+   var fits=(it.ft[0]<=lFt&&it.ft[1]<=wFt)||(it.ft[1]<=lFt&&it.ft[0]<=wFt);
+   return "<li><span>"+it.name+" <small>("+it.note+")</small></span><span class=\""+(fits?"yes":"no")+"\">"+(fits?"✓ Fits":"✗ Too big")+"</span></li>";
+ }).join("");
+ return {L:L,W:W,areaFt:areaFt,areaM:areaM,perFt:perFt,gallons:gallons,litres:litres,boxes:boxes};
+}
+function setUnit(next){
+ if(next===unit)return;
+ ["length","width","height"].forEach(function(id){
+   var v=parseFloat(els[id].value);
+   if(isFinite(v))els[id].value=next==="m"?+(v/FT_PER_M).toFixed(2):+(v*FT_PER_M).toFixed(1);
+ });
+ var b=parseFloat(els.box.value);
+ if(isFinite(b))els.box.value=next==="m"?+(b/SQFT_PER_SQM).toFixed(2):+(b*SQFT_PER_SQM).toFixed(0);
+ unit=next;
+ els.unitFt.setAttribute("aria-pressed",unit==="ft"?"true":"false");
+ els.unitM.setAttribute("aria-pressed",unit==="m"?"true":"false");
+ els.lenHint.textContent=unit==="ft"?"in feet, e.g. 12":"in metres, e.g. 3.7";
+ els.widHint.textContent=unit==="ft"?"in feet, e.g. 10":"in metres, e.g. 3";
+ els.boxHint.textContent=unit==="ft"?"sq ft per box (check the pack)":"sq m per box (check the pack)";
+ calc();
+}
+els.unitFt.addEventListener("click",function(){setUnit("ft");});
+els.unitM.addEventListener("click",function(){setUnit("m");});
+["length","width","height","box"].forEach(function(id){els[id].addEventListener("input",calc);});
+els.shareBtn.addEventListener("click",function(){
+ var r=calc();
+ var text="My room is "+r.L+" × "+r.W+" "+unit+": "+fmt(r.areaFt,0)+" sq ft ("+fmt(r.areaM,1)+" sq m), perimeter "+fmt(r.perFt,1)+" ft, paint about "+fmt(r.gallons,1)+" gal ("+fmt(r.litres,1)+" L) for 2 coats, flooring "+r.boxes+" boxes. Calculated with the free Room Size Calculator: https://aiguy4681-lab.github.io/small-apartment-blog/assets/tool-room-size-calculator.html";
+ function done(msg){els.shareMsg.textContent=msg;}
+ if(navigator.share){navigator.share({title:"Room Size Calculator result",text:text}).then(function(){done("Shared.");},function(){done("");});}
+ else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done("Result copied — paste it anywhere.");},function(){done(text);});}
+ else{done(text);}
+});
+calc();
+})();
+</script>
+</body></html>
